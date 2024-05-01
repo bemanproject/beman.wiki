@@ -1,3 +1,1 @@
-Some thoughts on our Mission Statement:
-
-The Beman Project is dedicated to provide the Guidance and Facilities to develop high quality C++ Libraries with the purpose of making it into the Standard.
+The Beman Project is dedicated to providing the guidance and facilities to ensure the highest quality libraries in ISO standard C++.  We help library authors with development best practices, peer review, and contributing to the C++ standard.  We distribute the libraries that are proposed to for standardization to ensure feedback ahead of standardization.
