@@ -1,6 +1,6 @@
 # 1. Purpose
 
-The Beman Project is dedicated to supporting the process for developers to Create and Incubate C++ libraries focused on the path to acceptance into the International Standard. Our mission is to foster collaboration, provide resources, promote best practices, and platform for feedback and usage of libraries by the C++ Community.
+The Beman Project is dedicated to providing the guidance and facilities to ensure the highest quality libraries in ISO standard C++. We help library authors with development best practices, peer review, and contributing to the C++ standard. We distribute the libraries that are proposed to for standardization to ensure feedback ahead of standardization.
 
 
 # 2. Membership
