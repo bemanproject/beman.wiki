@@ -7,7 +7,7 @@ The Beman Project is dedicated to supporting the process for developers to Creat
 
 ## 2.1 Membership Criteria:
 
- Membership in Beman is open to individuals who actively contribute to the development of libraries and proposal to the International Standard. Contributors must adhere to the organization's code of conduct.  Members are individuals who are fill a role in the project structure.
+Membership in Beman is open to individuals who actively contribute to the development of libraries and proposal to the International Standard. Contributors must adhere to the organization's code of conduct.  Members are individuals who fill a role in the project structure.
 
 ## 2.2 Membership Rights and Responsibilities:
 
